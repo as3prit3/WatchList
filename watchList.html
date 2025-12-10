@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <header>
+            <h1>Find your film</h1>
+            <a href="index.html" class="change-page">Search for movies</a>
+        </header>
+        <div class="search hidden" id="search">
+            <label for="search-bar">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search-icon lucide-search"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+            </label>
+            <input type="search" id="search-bar" placeholder="Search...">
+            <button class="search-btn" id="search-btn">Search</button>
+        </div>
+        <main id="watch-list">
+            <div class="empty-watch-list">
+                <p class="empty-search">Your watchlist is looking a little empty...</p>
+                <a href="index.html" class="add-movie"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-plus-icon lucide-circle-plus"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>Let’s add some movies!</a>
+            </div>
+        </main>
+        <script src="watchList.js"></script>
+    </body>
+</html>
